@@ -201,6 +201,27 @@
       ],
       "wind": false,
       "date": "2026-11-24"
+    },
+    {
+      "id": "mx4upg2ai7yd0",
+      "createdAt": 1796138867602,
+      "type": "doppio",
+      "teamA": [
+        "mwm5a5k4k92g1",
+        "mwm6wrs1rkhv4"
+      ],
+      "teamB": [
+        "mwm5aassqq7ww",
+        "mx4uosnjfsj3q"
+      ],
+      "sets": [
+        [
+          21,
+          18
+        ]
+      ],
+      "wind": false,
+      "date": "2026-12-01"
     }
   ]
 }
